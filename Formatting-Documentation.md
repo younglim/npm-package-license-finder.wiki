@@ -51,12 +51,14 @@ A .txt file with the formatted details of licenses, dependencies, authors, and t
 4. **Formatting Output**
 
 Generates formatted text for each dependency:
-  MIT
-  --------------
-  DependencyName
-  Copyright (c) to AuthorName
-  License terms here
-  ===========
+
+#####   MIT
+#####   --------------
+#####   DependencyName
+#####  Copyright (c) to AuthorName
+#####   License terms here
+#####   ===========
+
 Appends each formatted block to an array (outputLines).
 
 5. **Writing Output File**
