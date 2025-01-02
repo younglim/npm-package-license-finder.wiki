@@ -52,12 +52,9 @@ A .txt file with the formatted details of licenses, dependencies, authors, and t
 
 Generates formatted text for each dependency:
 
-_MIT_
-_--------------_
-_DependencyName_
-_Copyright (c) to AuthorName_
-_License terms here_
-_===========_
+
+<img width="301" alt="image" src="https://github.com/user-attachments/assets/df56b41d-63a0-421e-bb28-7b435e03eb7e" />
+
 
 Appends each formatted block to an array (outputLines).
 
