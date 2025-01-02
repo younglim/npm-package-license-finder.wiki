@@ -42,11 +42,11 @@ A .txt file with the formatted details of licenses, dependencies, authors, and t
 
 3. **Processing Dependency Information (inputCsvPath)**
 
-* Reads dependency data including license, author, and optional terms.
-* Resolves the terms:
-  * Uses Terms from the dependency file (generated-license.csv) if present.
-  * Falls back to the licenseTerms object from terms.csv if terms is not present.
-  * Defaults to 'No Terms Available' if neither is available.
+  * Reads dependency data including license, author, and optional terms.
+  * Resolves the terms:
+    * Uses Terms from the dependency file (generated-license.csv) if present.
+    * Falls back to the licenseTerms object from terms.csv if terms is not present.
+    * Defaults to 'No Terms Available' if neither is available.
 
 4. **Formatting Output**
 
