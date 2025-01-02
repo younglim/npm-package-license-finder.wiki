@@ -28,9 +28,13 @@ A .txt file with the formatted details of licenses, dependencies, authors, and t
 * Reads a CSV file mapping licenses to their terms.
 * Constructs an object licenseTerms of general/existing license terms:
 > {
+
 >   "MIT": "Some MIT terms here",
+
 >   "GPL-3.0": "GPL license terms",
+
 >   ...
+
 > }
 * Default fallback for licenses or terms not available:
   1. License: 'No License Available'
@@ -47,12 +51,12 @@ A .txt file with the formatted details of licenses, dependencies, authors, and t
 4. **Formatting Output**
 
 Generates formatted text for each dependency:
-> MIT
-> --------------
-> DependencyName
-> Copyright (c) to AuthorName
-> License terms here
-> ===========
+  MIT
+  --------------
+  DependencyName
+  Copyright (c) to AuthorName
+  License terms here
+  ===========
 Appends each formatted block to an array (outputLines).
 
 5. **Writing Output File**
@@ -60,13 +64,13 @@ Appends each formatted block to an array (outputLines).
 Writes the combined formatted blocks to a .txt file.
 Ensures each section is separated by a =========== delimiter.
 
-##### **Execution Flow**
+#### **Execution Flow**
 
 Command-line arguments are parsed:
-node licensing.js <input_csv_path> <terms_csv_path> <output_txt_path>
+node license-formatting.js <input_csv_path> <terms_csv_path> <output_txt_path>
 
 **Edge Cases Handled**
 
 * Missing License, Terms, or Author in either CSV file.
-* Complex license strings with multiple options or formatting quirks.
+* Complex license strings with multiple licenses.
 * Nonexistent input files result in errors.
