@@ -1,14 +1,14 @@
 
-#### **Overview of license-formatting.js**
+# **Overview of license-formatting.js**
 The script processes two CSV files to generate a formatted text file summarizing licensing information. Its primary function is to map license terms to dependencies using a provided CSV of license terms and another CSV of dependency data, and then output a neatly formatted .txt file.
 
-### Input Files:
+#### Input Files:
 
 inputCsvPath: Contains information about dependencies, licenses, authors, and optional terms.
 
 termsCsvPath: Contains mappings of licenses to their respective terms.
 
-### Output File:
+#### Output File:
 
 A .txt file with the formatted details of licenses, dependencies, authors, and terms.
 
@@ -52,12 +52,12 @@ A .txt file with the formatted details of licenses, dependencies, authors, and t
 
 Generates formatted text for each dependency:
 
-MIT
---------------
-DependencyName
-Copyright (c) to AuthorName
-License terms here
-===========
+_MIT_
+_--------------_
+_DependencyName_
+_Copyright (c) to AuthorName_
+_License terms here_
+_===========_
 
 Appends each formatted block to an array (outputLines).
 
