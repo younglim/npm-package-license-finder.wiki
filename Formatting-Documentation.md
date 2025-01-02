@@ -3,9 +3,13 @@
 The script processes two CSV files to generate a formatted text file summarizing licensing information. Its primary function is to map license terms to dependencies using a provided CSV of license terms and another CSV of dependency data, and then output a neatly formatted .txt file.
 
 Input Files:
+
 inputCsvPath: Contains information about dependencies, licenses, authors, and optional terms.
+
 termsCsvPath: Contains mappings of licenses to their respective terms.
+
 Output File:
+
 A .txt file with the formatted details of licenses, dependencies, authors, and terms.
 
 #### **Key Functionalities**
@@ -13,11 +17,11 @@ A .txt file with the formatted details of licenses, dependencies, authors, and t
 1. **License Parsing (parseLicense function)**
 * Extracts the first occurring license from license strings with more than a single license.
 * Handles:
-> 1. Parentheses and quotation marks.
-> 2. Multi-option licenses separated by "OR" or commas.
-> 3.Example:
-> > Input: "GPL-3.0 OR MIT"
-> > Output: GPL-3.0
+  1. Parentheses and quotation marks.
+  2. Multi-option licenses separated by "OR" or commas.
+  3.Example:
+    Input: "GPL-3.0 OR MIT"
+    Output: GPL-3.0
 
 2. **Loading License Terms (termsCsvPath)**
 
@@ -51,7 +55,7 @@ Generates formatted text for each dependency:
 > ===========
 Appends each formatted block to an array (outputLines).
 
-5. Writing Output File:
+5. **Writing Output File**
 
 Writes the combined formatted blocks to a .txt file.
 Ensures each section is separated by a =========== delimiter.
@@ -62,6 +66,7 @@ Command-line arguments are parsed:
 node licensing.js <input_csv_path> <terms_csv_path> <output_txt_path>
 
 **Edge Cases Handled**
+
 * Missing License, Terms, or Author in either CSV file.
 * Complex license strings with multiple options or formatting quirks.
 * Nonexistent input files result in errors.
