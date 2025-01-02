@@ -2,17 +2,17 @@
 #### **Overview of license-formatting.js**
 The script processes two CSV files to generate a formatted text file summarizing licensing information. Its primary function is to map license terms to dependencies using a provided CSV of license terms and another CSV of dependency data, and then output a neatly formatted .txt file.
 
-Input Files:
+### Input Files:
 
 inputCsvPath: Contains information about dependencies, licenses, authors, and optional terms.
 
 termsCsvPath: Contains mappings of licenses to their respective terms.
 
-Output File:
+### Output File:
 
 A .txt file with the formatted details of licenses, dependencies, authors, and terms.
 
-#### **Key Functionalities**
+## **Key Functionalities**
 
 1. **License Parsing (parseLicense function)**
 * Extracts the first occurring license from license strings with more than a single license.
@@ -52,12 +52,12 @@ A .txt file with the formatted details of licenses, dependencies, authors, and t
 
 Generates formatted text for each dependency:
 
-#####   MIT
-#####   --------------
-#####   DependencyName
-#####  Copyright (c) to AuthorName
-#####   License terms here
-#####   ===========
+MIT
+--------------
+DependencyName
+Copyright (c) to AuthorName
+License terms here
+===========
 
 Appends each formatted block to an array (outputLines).
 
@@ -66,12 +66,12 @@ Appends each formatted block to an array (outputLines).
 Writes the combined formatted blocks to a .txt file.
 Ensures each section is separated by a =========== delimiter.
 
-#### **Execution Flow**
+## **Execution Flow**
 
 Command-line arguments are parsed:
 node license-formatting.js <input_csv_path> <terms_csv_path> <output_txt_path>
 
-**Edge Cases Handled**
+## **Edge Cases Handled**
 
 * Missing License, Terms, or Author in either CSV file.
 * Complex license strings with multiple licenses.
