@@ -44,3 +44,18 @@ The current code reads a `package-lock.json` file and processes the dependencies
 8. **Cleanup**:
    - After extracting the tarball, the program removes the temporary extracted files and tarball to avoid cluttering the system with unnecessary data.
 
+#### **Improvements**
+
+1. **Handling Scoped Packages**:
+   - The program now correctly handles scoped packages (e.g., `@scope/package-name`) by removing the scope (`@scope`) and properly handling the package name during processing.
+   - This ensures that the package names are sanitized and compatible for output and further processing, such as downloading tarballs or querying the npm registry.
+
+2. **Extracting Author and Homepage from Tarball**:
+   - The program now extracts author and homepage information directly from the `package.json` file within the tarball. This is particularly useful for dependencies that might not have this data available in the `package-lock.json` file.
+   - If the tarball contains a valid `package.json`, the program looks for the `author` and `homepage` properties and uses them for the CSV output.
+
+3. **GitHub URL Cleanup**:
+   - Added logic to clean up GitHub URLs in the homepage field:
+     - The `https://github.com` part of the URL is removed.
+     - The `#readme` fragment (if present) is also removed.
+     - This results in a cleaner format for GitHub repository URLs, suitable for further processing.
